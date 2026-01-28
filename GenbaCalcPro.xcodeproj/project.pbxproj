@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E01234560001 /* GenbaCalcProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560002 /* GenbaCalcProApp.swift */; };
+		E01234560003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560004 /* ContentView.swift */; };
+		E01234560005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E01234560006 /* Assets.xcassets */; };
+		E01234560007 /* GenbaCalcPro.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = E01234560008 /* GenbaCalcPro.xcdatamodeld */; };
+		E01234560009 /* SlopeCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560010 /* SlopeCalculatorView.swift */; };
+		E01234560011 /* PitchCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560012 /* PitchCalculatorView.swift */; };
+		E01234560013 /* MaterialMixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560014 /* MaterialMixView.swift */; };
+		E01234560015 /* UnitConverterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560016 /* UnitConverterView.swift */; };
+		E01234560017 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560018 /* HistoryView.swift */; };
+		E01234560019 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560020 /* SettingsView.swift */; };
+		E01234560021 /* CalculationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560022 /* CalculationEngine.swift */; };
+		E01234560023 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560024 /* PersistenceController.swift */; };
+		E01234560025 /* CalculationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560026 /* CalculationModels.swift */; };
+		E01234560027 /* LargeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560028 /* LargeButton.swift */; };
+		E01234560029 /* ResultDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560030 /* ResultDisplayView.swift */; };
+		E01234560031 /* NumericInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560032 /* NumericInputField.swift */; };
+		E01234560033 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560034 /* HistoryViewModel.swift */; };
+		E01234560035 /* CalculationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560036 /* CalculationListView.swift */; };
+		E01234560037 /* StairCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560038 /* StairCalculatorView.swift */; };
+		E01234560039 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560040 /* Extensions.swift */; };
+		E01234560041 /* HistoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560042 /* HistoryDetailView.swift */; };
+		E01234560043 /* AreaCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560044 /* AreaCalculatorView.swift */; };
+		E01234560045 /* VolumeCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560046 /* VolumeCalculatorView.swift */; };
+		E01234560047 /* WeightCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560048 /* WeightCalculatorView.swift */; };
+		E01234560049 /* PDFExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E01234560053 /* PDFExportService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E01234560002 /* GenbaCalcProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenbaCalcProApp.swift; sourceTree = "<group>"; };
+		E01234560004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E01234560006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E01234560010 /* SlopeCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopeCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560012 /* PitchCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560014 /* MaterialMixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialMixView.swift; sourceTree = "<group>"; };
+		E01234560016 /* UnitConverterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitConverterView.swift; sourceTree = "<group>"; };
+		E01234560018 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		E01234560020 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E01234560022 /* CalculationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculationEngine.swift; sourceTree = "<group>"; };
+		E01234560024 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		E01234560026 /* CalculationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculationModels.swift; sourceTree = "<group>"; };
+		E01234560028 /* LargeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeButton.swift; sourceTree = "<group>"; };
+		E01234560030 /* ResultDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultDisplayView.swift; sourceTree = "<group>"; };
+		E01234560032 /* NumericInputField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumericInputField.swift; sourceTree = "<group>"; };
+		E01234560034 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		E01234560036 /* CalculationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculationListView.swift; sourceTree = "<group>"; };
+		E01234560038 /* StairCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StairCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560040 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		E01234560042 /* HistoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryDetailView.swift; sourceTree = "<group>"; };
+		E01234560044 /* AreaCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AreaCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560046 /* VolumeCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560048 /* WeightCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightCalculatorView.swift; sourceTree = "<group>"; };
+		E01234560050 /* GenbaCalcPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GenbaCalcPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E01234560051 /* GenbaCalcPro.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = GenbaCalcPro.xcdatamodel; sourceTree = "<group>"; };
+		E01234560052 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E01234560053 /* PDFExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExportService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E01234560060 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E01234560070 = {
+			isa = PBXGroup;
+			children = (
+				E01234560071 /* GenbaCalcPro */,
+				E01234560072 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E01234560071 /* GenbaCalcPro */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560073 /* App */,
+				E01234560074 /* Models */,
+				E01234560075 /* Views */,
+				E01234560076 /* ViewModels */,
+				E01234560077 /* Services */,
+				E01234560078 /* CoreData */,
+				E01234560079 /* Extensions */,
+				E01234560080 /* Resources */,
+			);
+			path = GenbaCalcPro;
+			sourceTree = "<group>";
+		};
+		E01234560072 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560050 /* GenbaCalcPro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E01234560073 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560002 /* GenbaCalcProApp.swift */,
+				E01234560004 /* ContentView.swift */,
+				E01234560052 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E01234560074 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560026 /* CalculationModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E01234560075 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560081 /* Calculation */,
+				E01234560082 /* History */,
+				E01234560083 /* Settings */,
+				E01234560084 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E01234560076 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560034 /* HistoryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E01234560077 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560022 /* CalculationEngine.swift */,
+				E01234560053 /* PDFExportService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E01234560078 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560024 /* PersistenceController.swift */,
+				E01234560008 /* GenbaCalcPro.xcdatamodeld */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		E01234560079 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560040 /* Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		E01234560080 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560006 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E01234560081 /* Calculation */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560036 /* CalculationListView.swift */,
+				E01234560010 /* SlopeCalculatorView.swift */,
+				E01234560038 /* StairCalculatorView.swift */,
+				E01234560012 /* PitchCalculatorView.swift */,
+				E01234560014 /* MaterialMixView.swift */,
+				E01234560016 /* UnitConverterView.swift */,
+				E01234560044 /* AreaCalculatorView.swift */,
+				E01234560046 /* VolumeCalculatorView.swift */,
+				E01234560048 /* WeightCalculatorView.swift */,
+			);
+			path = Calculation;
+			sourceTree = "<group>";
+		};
+		E01234560082 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560018 /* HistoryView.swift */,
+				E01234560042 /* HistoryDetailView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		E01234560083 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560020 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		E01234560084 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E01234560028 /* LargeButton.swift */,
+				E01234560030 /* ResultDisplayView.swift */,
+				E01234560032 /* NumericInputField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E01234560090 /* GenbaCalcPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E01234560091 /* Build configuration list for PBXNativeTarget "GenbaCalcPro" */;
+			buildPhases = (
+				E01234560092 /* Sources */,
+				E01234560060 /* Frameworks */,
+				E01234560093 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GenbaCalcPro;
+			productName = GenbaCalcPro;
+			productReference = E01234560050 /* GenbaCalcPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E01234560100 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E01234560090 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E01234560101 /* Build configuration list for PBXProject "GenbaCalcPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				Base,
+			);
+			mainGroup = E01234560070;
+			productRefGroup = E01234560072 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E01234560090 /* GenbaCalcPro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E01234560093 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E01234560005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E01234560092 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E01234560001 /* GenbaCalcProApp.swift in Sources */,
+				E01234560003 /* ContentView.swift in Sources */,
+				E01234560007 /* GenbaCalcPro.xcdatamodeld in Sources */,
+				E01234560009 /* SlopeCalculatorView.swift in Sources */,
+				E01234560011 /* PitchCalculatorView.swift in Sources */,
+				E01234560013 /* MaterialMixView.swift in Sources */,
+				E01234560015 /* UnitConverterView.swift in Sources */,
+				E01234560017 /* HistoryView.swift in Sources */,
+				E01234560019 /* SettingsView.swift in Sources */,
+				E01234560021 /* CalculationEngine.swift in Sources */,
+				E01234560023 /* PersistenceController.swift in Sources */,
+				E01234560025 /* CalculationModels.swift in Sources */,
+				E01234560027 /* LargeButton.swift in Sources */,
+				E01234560029 /* ResultDisplayView.swift in Sources */,
+				E01234560031 /* NumericInputField.swift in Sources */,
+				E01234560033 /* HistoryViewModel.swift in Sources */,
+				E01234560035 /* CalculationListView.swift in Sources */,
+				E01234560037 /* StairCalculatorView.swift in Sources */,
+				E01234560039 /* Extensions.swift in Sources */,
+				E01234560041 /* HistoryDetailView.swift in Sources */,
+				E01234560043 /* AreaCalculatorView.swift in Sources */,
+				E01234560045 /* VolumeCalculatorView.swift in Sources */,
+				E01234560047 /* WeightCalculatorView.swift in Sources */,
+				E01234560049 /* PDFExportService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E01234560110 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E01234560111 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E01234560112 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6RB78Z7H7Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GenbaCalcPro/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "現場計算Pro";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.genbacalcpro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E01234560113 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6RB78Z7H7Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GenbaCalcPro/App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "現場計算Pro";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.genbacalcpro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E01234560091 /* Build configuration list for PBXNativeTarget "GenbaCalcPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E01234560112 /* Debug */,
+				E01234560113 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E01234560101 /* Build configuration list for PBXProject "GenbaCalcPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E01234560110 /* Debug */,
+				E01234560111 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		E01234560008 /* GenbaCalcPro.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				E01234560051 /* GenbaCalcPro.xcdatamodel */,
+			);
+			currentVersion = E01234560051 /* GenbaCalcPro.xcdatamodel */;
+			path = GenbaCalcPro.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = E01234560100 /* Project object */;
+}
